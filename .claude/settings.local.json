@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.shipany.ai)",
+      "Bash(ping:*)",
+      "Bash(nslookup:*)",
+      "Bash(curl:*)",
+      "Bash(npm install:*)",
+      "Bash(pnpm add:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(pnpm list:*)",
+      "Bash(pnpm store prune:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm config set:*)",
+      "Bash(node:*)",
+      "Bash(find:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(pnpm dev:*)",
+      "WebFetch(domain:api.imgbb.com)",
+      "WebFetch(domain:imgbb.com)",
+      "WebSearch",
+      "Bash(ls:*)",
+      "Bash(npx drizzle-kit:*)",
+      "Bash(npm run lint:*)",
+      "*",
+      "Bash(pnpm run:*)",
+      "Bash(npm run dev:*)",
+      "WebFetch(domain:next-auth.js.org)",
+      "Bash(jq:*)",
+      "Bash(mv:*)",
+      "Bash(npm run:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(netsh interface ipv4 show:*)",
+      "WebFetch(domain:gemini.google)",
+      "Bash(taskkill /F /PID 20132)",
+      "Bash(taskkill:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

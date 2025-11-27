@@ -1,0 +1,639 @@
+﻿{
+  "template": "nanoedit-template",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "NanoEdit",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "NanoEdit"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Features",
+          "url": "/#feature",
+          "icon": "RiSparkling2Line"
+        },
+        {
+          "title": "🔥 Trending Templates",
+          "url": "/#examples"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "title": "Try Free AI Photo Editor",
+        "icon": "RiPlayFill",
+        "url": "/#image-editor",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Best AI Image Generator & Photo Editor",
+    "highlight_text": "Best AI",
+    "description": "NanoEdit delivers the best AI image generator and photo editor powered by Google's advanced Nano Banana series, including the latest Nano Banana Pro (Gemini 3.0 Pro). Create stunning 4K images, edit photos instantly with world-class AI technology—professional results in seconds, no design skills needed.",
+    "announcement": {
+      "label": "🚀 NEW",
+      "title": "Powered by Nano Banana Pro + Gemini 3.0 Pro",
+      "url": "/#features"
+    },
+    "tip": [
+      {
+        "text": "Generate & Edit",
+        "icon": "RiSparkling2Fill"
+      },
+      {
+        "text": "4K Quality Output",
+        "icon": "RiCpuFill"
+      },
+      {
+        "text": "Nano Banana Pro",
+        "icon": "RiFireFill"
+      },
+      {
+        "text": "Lightning Fast AI",
+        "icon": "RiFlashlightFill"
+      }
+    ],
+    "buttons": [
+      {
+        "title": "Start Editing",
+        "icon": "RiMagicFill",
+        "url": "#image-editor",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "🔥 View Popular Templates",
+        "icon": "RiFire2Fill",
+        "url": "#examples",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "Powered by World's Most Advanced AI Models",
+    "items": [
+      {
+        "title": "Nano Banana Pro",
+        "image": {
+          "src": "/imgs/icons/banana-icon.webp",
+          "alt": "Nano Banana Pro - Advanced AI image generation"
+        }
+      },
+      {
+        "title": "Google Gemini 3.0 Pro",
+        "image": {
+          "src": "/imgs/icons/gemini-icon.svg",
+          "alt": "Gemini 3.0 Pro powering NanoEdit"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Best AI Image Generator & Photo Editor",
+    "label": "About",
+    "description": "NanoEdit is the best AI image generator and photo editor powered by Google's advanced Nano Banana series, featuring the latest Nano Banana Pro with Gemini 3.0 Pro. Generate stunning 4K images from text, edit photos with natural language, and achieve professional results instantly. Simple, powerful, and designed for everyone.",
+    "image": {
+      "src": "/imgs/features/ai-editing.png"
+    },
+    "items": [
+      {
+        "title": "Generate & Edit with AI",
+        "description": "Create images from text or edit existing photos using Google's advanced Nano Banana models. Describe your vision in plain language and watch it come to life in stunning 4K quality.",
+        "icon": "RiChatSmile3Line"
+      },
+      {
+        "title": "Instant Professional Results",
+        "description": "Powered by the Nano Banana series including the latest Nano Banana Pro with Gemini 3.0 Pro, get professional-quality results in seconds. Perfect text rendering, accurate lighting, and flawless composition—every time.",
+        "icon": "RiFlashFill"
+      },
+      {
+        "title": "World's Best AI Models",
+        "description": "NanoEdit leverages Google's most advanced Nano Banana series models, including Nano Banana Pro with Gemini 3.0 Pro, to deliver cutting-edge AI image generation and photo editing capabilities.",
+        "icon": "RiRobot2Line"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Why NanoEdit is the Best Choice",
+    "label": "Benefits",
+    "description": "Experience the best AI image generator and photo editor powered by Google's advanced Nano Banana series—simple, fast, and incredibly powerful.",
+    "items": [
+      {
+        "title": "No Design Skills Required",
+        "description": "Simply describe what you want in plain language. Nano Banana Pro and Gemini 3.0 Pro transform your words into stunning visuals—no technical knowledge needed.",
+        "icon": "RiUserSmileLine",
+        "image": {
+          "src": "/imgs/features/easy-editing.png"
+        }
+      },
+      {
+        "title": "Lightning Fast Processing",
+        "description": "Generate 4K images or edit photos in seconds with Google's optimized Nano Banana series. Batch processing, instant edits, and real-time results that keep up with your workflow.",
+        "icon": "RiFlashLine",
+        "image": {
+          "src": "/imgs/features/fast-editing.png"
+        }
+      },
+      {
+        "title": "Professional Quality Output",
+        "description": "Powered by the Nano Banana series including Nano Banana Pro with Gemini 3.0 Pro, get perfect text rendering, accurate lighting, realistic shadows, and flawless composition in every image—professional results guaranteed.",
+        "icon": "RiStarFill",
+        "image": {
+          "src": "/imgs/features/professional-quality.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "label": "How to Use",
+    "title": "Generate & Edit in 4 Simple Steps",
+    "description": "Create stunning images or edit photos effortlessly with Nano Banana Pro and Gemini 3.0 Pro powering every step.",
+    "image": {
+      "src": "/imgs/features/how-to-use.png"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Upload or Start Fresh",
+        "description": "Upload an existing photo to edit, or start with a blank canvas to generate a brand new AI image using Nano Banana Pro."
+      },
+      {
+        "title": "Describe What You Want",
+        "description": "Type your vision in plain language. Nano Banana Pro and Gemini 3.0 Pro understand your intent and translate it into stunning visuals."
+      },
+      {
+        "title": "Get Professional Results",
+        "description": "Powered by the best AI models, receive high-quality 4K images with perfect details in seconds—no waiting, no complexity."
+      },
+      {
+        "title": "Download & Share",
+        "description": "Export your creation in multiple formats, share directly to social media, or save for your next project—all rights included."
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "label": "Features",
+    "title": "Powerful AI Image Generation & Editing Features",
+    "description": "Experience the complete suite of AI-powered tools. From generating images to professional photo editing—all powered by Google's advanced Nano Banana series models.",
+    "items": [
+      {
+        "title": "AI Image Generation",
+        "description": "Create stunning 4K images from text with Nano Banana Pro. Perfect text rendering, multilingual support, and photorealistic results—the best AI image generator available.",
+        "icon": "RiImageAddLine"
+      },
+      {
+        "title": "Smart Object Removal",
+        "description": "Remove unwanted objects, people, or distractions instantly. Powered by advanced Nano Banana models' intelligent fill technology for seamless, natural results.",
+        "icon": "RiEraserLine"
+      },
+      {
+        "title": "AI Photo Enhancement",
+        "description": "Upscale to 4K resolution with Google's Nano Banana series. Transform low-quality photos into professional-grade images—advanced AI image editor for enhancement.",
+        "icon": "RiHdLine"
+      },
+      {
+        "title": "Background Replacement",
+        "description": "Change backgrounds instantly while maintaining perfect lighting, shadows, and perspective. Nano Banana models ensure every edit looks natural and professional.",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "Style Transfer & Effects",
+        "description": "This AI image editor applies artistic styles and transforms photos with AI-powered filters. Our AI photo editor offers unlimited creative possibilities—from photorealistic to artistic.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "Resolution Enhancement",
+        "description": "Sharpen and upscale legacy assets so every campaign deliverable stays crisp across print, web, and social.",
+        "reverse": true,
+        "features": [
+          {
+            "icon": "RiHdLine",
+            "title": "4x Upscaling",
+            "description": "Preserve fine textures while boosting resolution up to 4x"
+          },
+          {
+            "icon": "RiMagicLine",
+            "title": "Detail Recovery",
+            "description": "AI reconstructs edges, hair, and fabric without halos"
+          },
+          {
+            "icon": "RiSparkling2Line",
+            "title": "Noise Cleanup",
+            "description": "Removes compression blur for studio-ready clarity"
+          }
+        ],
+        "buttons": [
+          {
+            "title": "Enhance Resolution",
+            "url": "/#image-editor",
+            "variant": "default",
+            "icon": "RiHdLine"
+          }
+        ],
+        "imageComparison": {
+          "originalImage": "/imgs/examples/retro-vintage/retro-classic-black-saree-before.png",
+          "editedImage": "/imgs/examples/retro-vintage/retro-classic-black-saree-after.png",
+          "aspectRatio": "horizontal",
+          "defaultSliderPosition": 40,
+          "originalLabel": "Original",
+          "editedLabel": "Enhanced",
+          "imageFit": "cover"
+        }
+      }
+    ]
+  },
+  "toolShowcase": {
+    "title": "See Our AI Image Generator & Photo Editor in Action",
+    "description": "Discover how NanoEdit leverages Google's advanced Nano Banana series, featuring Nano Banana Pro with Gemini 3.0 Pro, to deliver professional image generation and editing.",
+    "label": "Live Examples",
+    "items": [
+      {
+        "title": "Smart Object Removal",
+        "description": "Remove unwanted objects, photobombers, or distractions instantly with advanced Nano Banana AI. Get professional, seamless results in seconds.",
+        "badge": "Most Popular",
+        "features": [
+          {
+            "icon": "RiEyeLine",
+            "title": "Smart Detection",
+            "description": "AI automatically identifies and isolates objects for removal"
+          },
+          {
+            "icon": "RiFillDrip",
+            "title": "Intelligent Fill",
+            "description": "Seamlessly fills removed areas with matching background"
+          },
+          {
+            "icon": "RiTimeLine",
+            "title": "Instant Results",
+            "description": "Get professional results in under 10 seconds"
+          }
+        ],
+        "buttons": [
+          {
+            "title": "Try Free AI Image Editor",
+            "url": "/#image-editor",
+            "variant": "default",
+            "icon": "RiMagicLine"
+          }
+        ],
+        "imageComparison": {
+          "originalImage": "/imgs/examples/remove-objects/remove-object-before.webp",
+          "originalAlt": "Before Object Removal",
+          "editedImage": "/imgs/examples/remove-objects/remove-object-after.webp",
+          "afterAlt": "After Object Removal",
+          "aspectRatio": "horizontal",
+          "defaultSliderPosition": 35,
+          "originalLabel": "Before",
+          "editedLabel": "After",
+          "imageFit": "cover"
+        }
+      },
+      {
+        "title": "4K Image Enhancement",
+        "description": "Upscale photos to stunning 4K resolution with Google's Nano Banana series. Transform low-quality images into professional prints with advanced AI technology.",
+        "reverse": true,
+        "features": [
+          {
+            "icon": "RiHdLine",
+            "title": "4K Upscaling",
+            "description": "Upscale to 4K resolution with Nano Banana Pro's AI"
+          },
+          {
+            "icon": "RiMagicLine",
+            "title": "Detail Recovery",
+            "description": "Gemini 3.0 Pro reconstructs edges, textures, and fine details"
+          },
+          {
+            "icon": "RiSparkling2Line",
+            "title": "Noise Cleanup",
+            "description": "AI removes compression artifacts for crystal-clear results"
+          }
+        ],
+        "buttons": [
+          {
+            "title": "Try Enhancement",
+            "url": "/#image-editor",
+            "variant": "default",
+            "icon": "RiHdLine"
+          }
+        ],
+        "imageComparison": {
+          "originalImage": "/imgs/examples/image-enhancer/image-enhancer-before.jpg",
+          "editedImage": "/imgs/examples/image-enhancer/image-enhancer-after.jpg",
+          "aspectRatio": "horizontal",
+          "defaultSliderPosition": 40,
+          "originalLabel": "Original",
+          "editedLabel": "Enhanced",
+          "imageFit": "cover"
+        }
+      },
+      {
+        "title": "AI Background Replacement",
+        "description": "Change backgrounds instantly with advanced Nano Banana AI. Transport subjects anywhere while maintaining perfect lighting and shadows—professional results guaranteed.",
+        "features": [
+          {
+            "icon": "RiEarthLine",
+            "title": "Any Location",
+            "description": "Replace backgrounds with any real or imaginary location"
+          },
+          {
+            "icon": "RiContrastLine",
+            "title": "Perfect Matching",
+            "description": "AI adjusts lighting and colors for realistic integration"
+          },
+          {
+            "icon": "RiCrop2Line",
+            "title": "Precise Edges",
+            "description": "Clean, professional edge detection and masking"
+          }
+        ],
+        "buttons": [
+          {
+            "title": "Try AI Photo Editor",
+            "url": "/#image-editor",
+            "variant": "default",
+            "icon": "RiImageLine"
+          }
+        ],
+        "imageComparison": {
+          "originalImage": "/imgs/examples/remove-background/remove-background-before.webp",
+          "editedImage": "/imgs/examples/remove-background/remove-background-after.webp",
+          "aspectRatio": "horizontal",
+          "defaultSliderPosition": 35,
+          "originalLabel": "Original",
+          "editedLabel": "AI Background",
+          "imageFit": "cover"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "Numbers",
+    "title": "Trusted by Creators Worldwide",
+    "description": "Join thousands using the best AI image generator & photo editor powered by Google's advanced Nano Banana series.",
+    "icon": "RiHeartFill",
+    "items": [
+      {
+        "title": "Images Edited",
+        "label": "2.5M+",
+        "description": "Successfully processed"
+      },
+      {
+        "title": "Active Users",
+        "label": "50K+",
+        "description": "Creative professionals"
+      },
+      {
+        "title": "Average Time",
+        "label": "8s",
+        "description": "Per AI edit"
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Testimonials",
+    "title": "What Creators Say About Our AI Image Generator & Photo Editor",
+    "description": "Photographers, designers, and marketers love NanoEdit's AI image generator and AI photo editor powered by Google's advanced Nano Banana series.",
+    "icon": "RiThumbUpFill",
+    "items": [
+      {
+        "title": "Sarah Mitchell",
+        "label": "Professional Photographer",
+        "description": "NanoEdit's AI photo editor powered by Nano Banana Pro has revolutionized my workflow. What used to take hours now takes seconds. The best AI image generator I've used!",
+        "image": {
+          "src": "/imgs/users/photographer.png"
+        }
+      },
+      {
+        "title": "Alex Rodriguez",
+        "label": "Social Media Manager",
+        "description": "As an AI image generator and photo editor, NanoEdit is unbeatable. I create stunning visuals for multiple brands instantly with Google's advanced Nano Banana models.",
+        "image": {
+          "src": "/imgs/users/social-media.png"
+        }
+      },
+      {
+        "title": "Emily Chen",
+        "label": "E-commerce Entrepreneur",
+        "description": "This AI photo editor is a game-changer for product photos. The AI image generator creates professional images without expensive shoots—Nano Banana technology delivers amazing results!",
+        "image": {
+          "src": "/imgs/users/entrepreneur.png"
+        }
+      },
+      {
+        "title": "Marco Silva",
+        "label": "Graphic Designer",
+        "description": "The best AI image editor I've tried. Nano Banana Pro's AI understands lighting, shadows, and composition perfectly. Worth every credit!",
+        "image": {
+          "src": "/imgs/users/designer.png"
+        }
+      },
+      {
+        "title": "Lisa Wang",
+        "label": "Travel Blogger",
+        "description": "This AI photo editor lets me create stunning travel photos instantly. The AI image generator powered by Nano Banana series is incredibly powerful!",
+        "image": {
+          "src": "/imgs/users/blogger.png"
+        }
+      },
+      {
+        "title": "David Kim",
+        "label": "Real Estate Agent",
+        "description": "Property photos look professional with this AI image editor. Nano Banana Pro's enhancement features help me sell homes faster with stunning visuals.",
+        "image": {
+          "src": "/imgs/users/realtor.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Everything you need to know about NanoEdit, the best AI image generator and photo editor powered by Google's advanced Nano Banana series.",
+    "items": [
+      {
+        "title": "What AI models does NanoEdit use?",
+        "description": "NanoEdit is powered by Google's advanced Nano Banana series models, including the latest Nano Banana Pro built on Gemini 3.0 Pro. These models deliver the best text rendering, 4K quality output, and professional-grade results. You can choose between different Nano Banana models depending on your needs."
+      },
+      {
+        "title": "How is Nano Banana Pro different from nano banana ai?",
+        "description": "Nano Banana Pro is a major upgrade from nano banana ai. While nano banana ai was powerful, Nano Banana Pro offers 2x faster processing, 4K resolution output (vs 1K), perfect multilingual text rendering, and advanced reasoning with Gemini 3.0 Pro. If you used nano banana ai before, you'll love Nano Banana Pro's professional-grade controls for lighting, composition, and style."
+      },
+      {
+        "title": "Can I generate images from text with NanoEdit?",
+        "description": "Yes! NanoEdit is the best AI image generator powered by Nano Banana Pro. Simply describe what you want in plain language, and our AI will create stunning 4K images with perfect details, accurate text rendering, and photorealistic quality in seconds."
+      },
+      {
+        "title": "What makes NanoEdit the best AI photo editor?",
+        "description": "NanoEdit combines Nano Banana Pro with Gemini 3.0 Pro to deliver unmatched quality. You get 4K resolution, perfect text rendering, intelligent object removal, instant background replacement, professional color grading, and lightning-fast processing—all through simple, natural language commands."
+      },
+      {
+        "title": "How long does it take to generate or edit images?",
+        "description": "With Nano Banana Pro's optimized processing, most image generation and editing tasks complete in 5-15 seconds. Complex 4K edits may take slightly longer, but Gemini pro ensures you always get professional results quickly."
+      },
+      {
+        "title": "Do I need design skills to use NanoEdit?",
+        "description": "Not at all! NanoEdit is designed for everyone. Just describe your vision in plain language—Nano Banana Pro and Gemini 3.0 Pro handle all the technical work. No Photoshop knowledge, no design experience needed. Anyone can create professional images."
+      },
+      {
+        "title": "What image formats and sizes does NanoEdit support?",
+        "description": "NanoEdit supports all common formats: JPG, PNG, WebP, and HEIC. Generate images up to 4K resolution with Nano Banana Pro, or edit existing photos while maintaining their original quality. Our ai image editor preserves maximum detail throughout the process."
+      },
+      {
+        "title": "How does NanoEdit pricing work?",
+        "description": "New users receive 10 credits to try NanoEdit's AI image generator and photo editor features powered by Google's Nano Banana series. For more generations, 4K output, and priority processing, purchase additional credits or upgrade to our Premium plan for the best value."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "label": "Get Started",
+    "title": "Start Creating Today",
+    "description": "Join thousands using the best AI image generator & photo editor. Powered by Google's advanced Nano Banana series including Nano Banana Pro with Gemini 3.0 Pro—sign up and get 10 credits to start generating and editing images instantly.",
+    "buttons": [
+      {
+        "title": "Try Now",
+        "url": "/#image-editor",
+        "target": "_self",
+        "icon": "RiMagicFill"
+      },
+      {
+        "title": "View Examples",
+        "url": "/#examples",
+        "target": "_self",
+        "variant": "outline",
+        "icon": "RiGalleryLine"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "NanoEdit",
+      "description": "NanoEdit is the best AI image generator & photo editor powered by Google's advanced Nano Banana series, including Nano Banana Pro with Gemini 3.0 Pro. Create, edit, and transform images with professional AI—10 credits on signup.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "NanoEdit - AI Image Generator & Photo Editor"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 NanoEdit. All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "Product",
+          "children": [
+            {
+              "title": "Features",
+              "url": "/#feature"
+            },
+            {
+              "title": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "title": "Examples",
+              "url": "/#examples"
+            }
+          ]
+        },
+        // {
+        //   "title": "Resources",
+        //   "children": [
+        //     {
+        //       "title": "Tutorial",
+        //       "url": "/tutorial"
+        //     },
+        //     {
+        //       "title": "API Docs",
+        //       "url": "/docs"
+        //     },
+        //     {
+        //       "title": "Blog",
+        //       "url": "/blog"
+        //     }
+        //   ]
+        // },
+        {
+          "title": "Company",
+          "children": [
+            {
+              "title": "About",
+              "url": "/about"
+            },
+            {
+              "title": "Contact",
+              "url": "/contact"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        // {
+        //   "title": "X",
+        //   "icon": "RiTwitterXFill",
+        //   "url": "https://x.com/nanoedit",
+        //   "target": "_blank"
+        // },
+        // {
+        //   "title": "Instagram",
+        //   "icon": "RiInstagramFill",
+        //   "url": "https://instagram.com/nanoedit",
+        //   "target": "_blank"
+        // },
+        // {
+        //   "title": "Discord",
+        //   "icon": "RiDiscordFill",
+        //   "url": "https://discord.gg/nanoedit",
+        //   "target": "_blank"
+        // },
+        {
+          "title": "Email",
+          "icon": "RiMailLine",
+          "url": "mailto:drewgrant616@gmail.com",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

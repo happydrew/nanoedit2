@@ -1,0 +1,16 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /console/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /admin/
+
+# Host
+Host: https://nanoedit.art
+
+# Sitemaps
+Sitemap: https://nanoedit.art/sitemap.xml

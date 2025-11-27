@@ -1,0 +1,620 @@
+{
+  "metadata": {
+    "title": "NanoEdit | 基于 nano banana ai 的 AI 图片编辑器",
+    "description": "NanoEdit 是一款基于 nano banana ai 和 Gemini Flash 2.5 的 AI 图片编辑器，帮助你即时完成专业级效果。",
+    "keywords": "NanoEdit, AI 图片编辑器, nano banana ai"
+  },
+  "user": {
+    "sign_in": "登录",
+    "sign_out": "退出登录",
+    "credits": "额度",
+    "api_keys": "API 密钥",
+    "my_orders": "我的订单",
+    "user_center": "用户中心",
+    "admin_system": "管理后台"
+  },
+  "sign_modal": {
+    "sign_in_title": "登录",
+    "sign_in_description": "登录您的账户",
+    "sign_up_title": "注册",
+    "sign_up_description": "创建新账户",
+    "email_title": "邮箱",
+    "email_placeholder": "请输入您的邮箱",
+    "password_title": "密码",
+    "password_placeholder": "请输入您的密码",
+    "forgot_password": "忘记密码？",
+    "or": "或",
+    "continue": "继续",
+    "no_account": "还没有账户？",
+    "email_sign_in": "使用邮箱登录",
+    "google_sign_in": "使用 Google 登录",
+    "github_sign_in": "使用 GitHub 登录",
+    "close_title": "关闭",
+    "cancel_title": "取消",
+    "login_bonus_tip": "您已获得10个免费积分—登录即可领取 🙂",
+    "free_try_prompt": ""
+  },
+  "my_orders": {
+    "title": "我的订单",
+    "description": "在 ShipAny 上购买的订单。",
+    "no_orders": "未找到订单",
+    "tip": "",
+    "activate_order": "激活订单",
+    "actived": "已激活",
+    "join_discord": "加入 Discord",
+    "read_docs": "阅读文档",
+    "table": {
+      "order_no": "订单号",
+      "email": "邮箱",
+      "product_name": "产品名称",
+      "status": "状态",
+      "status_created": "已创建",
+      "status_paid": "已支付",
+      "status_deleted": "已删除",
+      "amount": "金额",
+      "paid_at": "支付时间",
+      "github_username": "GitHub 用户名",
+      "manage_billing": "管理账单",
+      "interval": "周期",
+      "interval_month": "月付",
+      "interval_year": "年付",
+      "interval_one_time": "一次性"
+    }
+  },
+  "my_credits": {
+    "title": "我的积分",
+    "left_tip": "剩余积分: {left_credits}",
+    "no_credits": "没有积分记录",
+    "recharge": "充值",
+    "table": {
+      "trans_no": "交易号",
+      "trans_type": "交易类型",
+      "credits": "积分",
+      "updated_at": "更新时间",
+      "status": "状态",
+      "expired_at": "过期时间",
+      "created_at": "创建时间"
+    }
+  },
+  "api_keys": {
+    "title": "API 密钥",
+    "tip": "请妥善保管您的 API 密钥，避免泄露",
+    "no_api_keys": "没有 API 密钥",
+    "create_api_key": "创建 API 密钥",
+    "table": {
+      "name": "名称",
+      "key": "密钥",
+      "created_at": "创建时间"
+    },
+    "form": {
+      "name": "名称",
+      "name_placeholder": "API 密钥名称",
+      "submit": "提交"
+    }
+  },
+  "blog": {
+    "title": "博客",
+    "description": "关于 ShipAny 的新闻、资源和更新",
+    "read_more_text": "阅读更多"
+  },
+  "my_invites": {
+    "title": "我的邀请",
+    "description": "查看您的邀请记录",
+    "no_invites": "未找到邀请记录",
+    "my_invite_link": "我的邀请链接",
+    "edit_invite_link": "编辑邀请链接",
+    "copy_invite_link": "复制邀请链接",
+    "invite_code": "邀请码",
+    "invite_tip": "每邀请 1 位朋友购买 ShipAny，奖励 $50。",
+    "invite_balance": "邀请奖励余额",
+    "total_invite_count": "总邀请人数",
+    "total_paid_count": "已充值人数",
+    "total_award_amount": "总奖励金额",
+    "update_invite_code": "设置邀请码",
+    "update_invite_code_tip": "输入你的自定义邀请码",
+    "update_invite_button": "保存",
+    "no_orders": "你需要先购买过 ShipAny 才能邀请朋友",
+    "no_affiliates": "你暂无邀请朋友的权限，请联系我们申请开通。",
+    "table": {
+      "invite_time": "邀请时间",
+      "invite_user": "邀请用户",
+      "status": "状态",
+      "reward_percent": "奖励比例",
+      "reward_amount": "奖励金额",
+      "pending": "已注册，未支付",
+      "completed": "已支付"
+    }
+  },
+  "feedback": {
+    "title": "反馈",
+    "description": "我们很乐意听取您对产品的看法或如何改进产品体验。",
+    "submit": "提交",
+    "loading": "提交中...",
+    "contact_tip": "其他联系方式",
+    "rating_tip": "您对 ShipAny 的看法如何？",
+    "placeholder": "在这里留下您的反馈..."
+  },
+  "common": {
+    "video_not_supported": "您的浏览器不支持视频标签。",
+    "pause_video": "暂停",
+    "play_video": "播放",
+    "unmute_video": "取消静音",
+    "mute_video": "静音",
+    "no_media_available": "没有媒体可用",
+    "auth_required": "请登录后继续",
+    "coming_soon_title": "即将推出",
+    "coming_soon_message": "即将推出，敬请期待！",
+    "coming_soon_close": "知道了"
+  },
+  "promptEngine": {
+    "header": {
+      "title": "提示引擎",
+      "subtitle": "用 AI 能力为你的图片进行编辑"
+    },
+    "tabs": {
+      "imageToImage": "图生图",
+      "textToImage": "文生图"
+    },
+    "refImage": {
+      "title": "参考图片",
+      "count": "{count}/{max}",
+      "upload": {
+        "ctaEmpty": "添加图片",
+        "ctaMore": "继续添加",
+        "hint": "最大 50MB • 拖拽上传或点击选择"
+      }
+    },
+    "mainPrompt": {
+      "title": "提示词",
+      "placeholder": "描述你希望如何编辑图片...(例如：更鲜艳、添加日落背景、卡通风格等)"
+    },
+    "buttons": {
+      "copy": "复制",
+      "generate": "立即生成",
+      "generating": "生成中..."
+    },
+    "status": {
+      "editing": "正在编辑你的图片...",
+      "hint": "AI 正在施展魔法，通常需要 30-60 秒..."
+    },
+    "gallery": {
+      "title": "输出画廊",
+      "subtitle": "你的极速 AI 作品将立即展示在这里",
+      "download": "下载"
+    },
+    "empty": {
+      "title": "随时准备开始生成",
+      "hintImageToImage": "上传图片并输入提示词即可开始",
+      "hintTextToImage": "输入你的提示词，释放 Nano Banana AI 图像编辑的力量"
+    }
+  },
+  "styleGallery": {
+    "section": {
+      "badge": "🔥 热门模板",
+      "title": "最受欢迎的 AI 照片编辑模板",
+      "description": "发现由 Nano Banana AI 驱动的流行社媒风格，用我们的 Gemini AI 图像模板创作爆款内容。"
+    },
+    "slider": {
+      "before": "前",
+      "after": "后"
+    },
+    "card": {
+      "trending": "🔥 热门"
+    },
+    "loadMore": "加载更多模板",
+    "examples": {
+      "retroClassicBlackSaree": {
+        "title": "经典黑纱复古风格",
+        "description": "将照片转换为带有温暖复古色调的经典黑纱复古风格作品。",
+        "category": "复古"
+      },
+      "retroWhitePolkaDotSaree": {
+        "title": "白色波点纱丽复古风格",
+        "description": "将照片转换为带有温暖复古色调的白色波点纱丽复古风格作品。",
+        "category": "复古"
+      },
+      "retroRedSareeDrama": {
+        "title": "红色纱丽戏剧复古风格",
+        "description": "将照片转换为带有温暖复古色调的红色纱丽戏剧复古风格作品。",
+        "category": "复古"
+      }
+    }
+  },
+  "tasks": {
+    "my_tasks": "我的任务",
+    "no_tasks": "暂无任务",
+    "loading": "加载中...",
+    "refresh": "刷新",
+    "filters": {
+      "label": "筛选:",
+      "task_type": "任务类型",
+      "status": "状态",
+      "all_types": "全部类型",
+      "all_status": "全部状态"
+    },
+    "table": {
+      "task_id": "任务ID",
+      "task_type": "任务类型",
+      "credits_consumed": "消耗积分",
+      "credits_remaining": "剩余积分",
+      "status": "状态",
+      "created_at": "创建时间",
+      "updated_at": "更新时间"
+    },
+    "task_types": {
+      "ai_image_edit": "AI图片编辑",
+      "ai_text_generation": "AI文本生成",
+      "ai_video_generation": "AI视频生成"
+    },
+    "task_status": {
+      "pending": "等待中",
+      "processing": "处理中",
+      "success": "成功",
+      "failed": "失败",
+      "cancelled": "已取消"
+    },
+    "pagination": {
+      "total_tasks": "共 {total} 个任务，第 {page} / {pages} 页",
+      "previous": "上一页",
+      "next": "下一页"
+    },
+    "errors": {
+      "fetchFailed": "获取任务列表失败",
+      "fetchError": "获取任务列表错误"
+    }
+  },
+  "imageEditor": {
+    "header": {
+      "title": "AI图片编辑器 - 病毒式社交媒体趋势",
+      "label": "立即尝试",
+      "subtitle": "使用我们先进的{aiImageEditor}将您的照片转化为病毒式内容。创建趋势风格，提升图像质量，并使用尖端的{nanoBananaAi}技术生成社交媒体热点。从背景移除到风格变换，体验{geminiAiPhotoGenerator}与{newGeminiTrendPrompt}模板的强大功能。",
+      "aiImageEditor": "AI图像编辑器",
+      "nanoBananaAi": "nano banana ai",
+      "geminiAiPhotoGenerator": "gemini ai 照片生成器",
+      "newGeminiTrendPrompt": "新 gemini 趋势提示"
+    },
+    "promptEngine": {
+      "title": "AI图像编辑器",
+      "subtitle": "由先进的{nanoBananaAi}驱动的专业编辑",
+      "tabs": {
+        "imageToImage": "图生图",
+        "textToImage": "文生图"
+      },
+      "refImage": {
+        "title": "参考图片",
+        "count": "{count}/{max}",
+        "upload": {
+          "ctaEmpty": "添加图片",
+          "ctaMore": "继续添加",
+          "hint": "最大 50MB • 拖拽上传或点击选择",
+          "limitNote": "最多 {maxFiles} 张图片，每张不超过 {maxSize}"
+        }
+      },
+      "mainPrompt": {
+        "title": "主要提示词",
+        "placeholder": "描述您的愿景...（例如：'复古电影风格'、'流行的TikTok美学'、'应用新gemini趋势提示效果'）"
+      },
+      "buttons": {
+        "generate": "立即生成",
+        "generating": "生成中..."
+      },
+      "defaultPrompt": "让图像更加鲜艳，并添加戏剧性的光影效果"
+    },
+    "gallery": {
+      "title": "您的创作",
+      "subtitle": "使用{geminiAiPhotoGenerator}生成的病毒式就绪内容",
+      "downloadAlt": "下载",
+      "generatedImages": "生成的图片 ({count})",
+      "creatingContent": "正在创建病毒式内容...",
+      "progress": "{progress}%",
+      "aiCrafting": "我们的{aiFotoEditor}正在为您制作完美的社交媒体内容...",
+      "aiFotoEditor": "ai foto editor"
+    },
+    "empty": {
+      "title": "准备开始病毒传播？",
+      "hintImageToImage": "上传您的照片（最多5张图片）并描述您的梦想风格。我们由nano banana ai驱动的AI照片编辑器将把它们转化为趋势内容。",
+      "hintTextToImage": "描述您的愿景，观看我们的AI图像编辑器用尖端技术创建病毒式就绪内容。"
+    },
+    "aspectRatios": {
+      "auto": "自动",
+      "square": "正方形 (1:1)",
+      "portraitSmall": "竖版 (3:4)",
+      "portraitLarge": "竖版 (9:16)",
+      "landscapeSmall": "横版 (4:3)",
+      "landscapeLarge": "横版 (16:9)"
+    },
+    "progress": {
+      "message1": "我们的先进AI模型正在努力按照您的要求生成图片...",
+      "message2": "请耐心等待，一般1分钟之内能够完成图片生成",
+      "message3": "正在使用最新的Nano Banana技术处理您的请求",
+      "message4": "您的创意正在被AI精心雕琢，马上就好",
+      "message5": "高质量的图片生成需要一些时间，请稍候",
+      "message6": "AI正在理解您的需求并创造独特的视觉效果",
+      "completed": "图片生成完成！",
+      "failed": "图片生成失败，请重试"
+    },
+    "errors": {
+      "loginRequired": "请登录以使用AI图像编辑",
+      "insufficientCredits": "积分不足。您需要至少2个积分进行AI图像编辑。",
+      "uploadFailed": "上传失败",
+      "generateFailed": "生成失败",
+      "taskTimeout": "任务超时",
+      "pollError": "检查状态失败",
+      "serverTimeout": "服务器响应超时，请稍后重试。",
+      "unknownError": "发生未知错误。",
+      "maxFileCount": "最多只能上传 {count} 张图片。",
+      "fileTooLarge": "图片 \"{name}\" 超过 {size} 大小限制，已跳过。",
+      "invalidFileType": "文件 \"{name}\" 不是有效的图片格式，已跳过。",
+      "missingImageUrl": "生成成功但未返回图片地址。",
+      "generationFailedTitle": "生成失败",
+      "creditsRefundTitle": "积分将自动退还",
+      "creditsRefundMessage": "您在此次失败生成中消耗的积分已退还到您的账户，可立即使用。",
+      "tryAgain": "重试",
+      "dismiss": "关闭",
+      "aiProcessingError": {
+        "title": "AI处理错误",
+        "message": "AI在处理您的图片时遇到了意外错误。",
+        "suggestion": "请尝试使用不同的图片或简化您的提示词。"
+      },
+      "serviceUnavailable": {
+        "title": "服务暂时不可用",
+        "message": "AI图片生成服务当前遇到问题。",
+        "suggestion": "请稍等片刻后重试。"
+      },
+      "invalidRequest": {
+        "title": "请求无效",
+        "message": "您的请求格式存在问题。",
+        "suggestion": "请检查您的图片格式和提示词，然后重试。"
+      },
+      "timeout": {
+        "title": "处理超时",
+        "message": "生成过程耗时过长，已被取消。",
+        "suggestion": "请尝试使用更简单的提示词或更小的图片尺寸。"
+      },
+      "networkError": {
+        "title": "连接错误",
+        "message": "无法连接到生成服务。",
+        "suggestion": "请检查您的网络连接并重试。"
+      },
+      "general": {
+        "title": "生成错误",
+        "message": "生成过程中发生了意外错误。",
+        "suggestion": "请重试，如果问题持续存在请联系客服。"
+      }
+    },
+    "status": {
+      "uploading": "正在上传图片...",
+      "submitting": "正在提交请求...",
+      "processing": "正在处理任务...",
+      "success": "生成成功！",
+      "error": "发生错误",
+      "failed": "生成失败",
+      "networkError": "网络暂时不可用，正在重试..."
+    }
+  },
+  "about": {
+    "title": "关于 NanoEdit",
+    "whatIs": {
+      "title": "什么是 NanoEdit？",
+      "description": "NanoEdit 是一个前沿的AI驱动图像编辑平台，彻底改变了您创建和编辑图像的方式。我们采用最新的人工智能技术构建，让专业级的图像编辑变得人人可及，无论您的技术水平如何。"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "description": "我们相信强大的图像编辑工具应该是简单、快速且全球创作者都能使用的。我们的使命是通过提供以下功能来普及AI驱动的图像编辑：",
+      "features": {
+        "fast": {
+          "title": "闪电般的处理速度",
+          "description": "几秒钟而非几小时就能获得专业效果"
+        },
+        "intuitive": {
+          "title": "直观的界面",
+          "description": "没有复杂的学习曲线或技术障碍"
+        },
+        "advanced": {
+          "title": "先进的AI模型",
+          "description": "由最先进的Nano Banana和Gemini AI技术驱动"
+        },
+        "flexible": {
+          "title": "灵活的工作流程",
+          "description": "支持文本到图像和图像到图像编辑"
+        }
+      }
+    },
+    "keyFeatures": {
+      "title": "核心功能",
+      "aiGeneration": {
+        "title": "AI图像生成与编辑",
+        "feature1": "使用自然语言提示词转换图像",
+        "feature2": "支持多种宽高比和输出格式",
+        "feature3": "由先进AI模型提供的高质量结果"
+      },
+      "userFriendly": {
+        "title": "用户友好的体验",
+        "feature1": "为创作者设计的简洁、现代界面",
+        "feature2": "实时进度跟踪，配有有用的状态消息",
+        "feature3": "无缝的上传和下载工作流程"
+      },
+      "pricing": {
+        "title": "灵活定价",
+        "feature1": "基于积分的系统，经济高效的使用方式",
+        "feature2": "没有订阅锁定 - 仅为您使用的部分付费",
+        "feature3": "透明定价，无隐藏费用"
+      }
+    },
+    "technology": {
+      "title": "技术架构",
+      "description": "NanoEdit 构建在现代、可靠的技术之上：",
+      "aiModels": {
+        "title": "AI模型",
+        "description": "Nano Banana Edit 和 Google Gemini，提供卓越的图像处理能力"
+      },
+      "frontend": {
+        "title": "前端",
+        "description": "Next.js 15 配合 React 和 TypeScript，提供响应式用户体验"
+      },
+      "auth": {
+        "title": "身份验证",
+        "description": "安全的 Google 和 GitHub 集成登录"
+      },
+      "infrastructure": {
+        "title": "基础设施",
+        "description": "可扩展的云架构，确保可靠的性能"
+      }
+    },
+    "values": {
+      "title": "我们的价值观",
+      "innovation": {
+        "title": "创新",
+        "description": "我们持续整合最新的AI突破，提供前沿的编辑能力。"
+      },
+      "simplicity": {
+        "title": "简洁",
+        "description": "复杂的技术应该感觉简单。我们专注于直观的设计和无缝的用户体验。"
+      },
+      "quality": {
+        "title": "质量",
+        "description": "每个功能都经过精心打磨，确保专业级的结果。"
+      },
+      "accessibility": {
+        "title": "无障碍",
+        "description": "我们相信强大的工具应该让所有技能水平和背景的创作者都能使用。"
+      }
+    },
+    "team": {
+      "title": "团队",
+      "description": "NanoEdit 由一支充满激情的工程师和设计师团队开发，他们相信AI技术的变革力量。我们致力于构建能够激发创造力并让高级图像编辑变得人人可及的工具。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "description": "有问题、反馈或需要支持？我们很乐意听取您的意见！",
+      "email": {
+        "label": "邮箱"
+      }
+    },
+    "footer": {
+      "message": "加入数千名已经在使用 NanoEdit 实现创意愿景的创作者。今天就开始编辑，体验AI驱动图像创作的未来。"
+    }
+  },
+  "contact": {
+    "title": "联系 NanoEdit",
+    "getInTouch": {
+      "title": "联系我们",
+      "description": "我们很乐意听取您的意见！无论您对我们的AI图像编辑平台有疑问、需要技术支持，还是想分享反馈，我们都随时为您提供帮助。"
+    },
+    "primaryContact": {
+      "title": "主要联系方式",
+      "email": {
+        "label": "邮箱"
+      },
+      "responseTime": "我们的团队通常会在工作日的24小时内回复询问。"
+    },
+    "helpWith": {
+      "title": "我们能为您提供什么帮助",
+      "technical": {
+        "title": "技术支持",
+        "issue1": "图像上传或处理问题",
+        "issue2": "账户访问和身份验证问题",
+        "issue3": "积分系统和计费问题",
+        "issue4": "功能使用和故障排除"
+      },
+      "business": {
+        "title": "商务咨询",
+        "inquiry1": "合作机会",
+        "inquiry2": "定制集成请求",
+        "inquiry3": "企业解决方案",
+        "inquiry4": "API访问和文档"
+      },
+      "feedback": {
+        "title": "反馈和建议",
+        "type1": "功能请求和改进建议",
+        "type2": "用户体验反馈",
+        "type3": "错误报告和问题",
+        "type4": "平台的一般建议"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "description": "在联系我们之前，您可能会在常见问题中找到答案：",
+      "account": {
+        "title": "账户和身份验证",
+        "q1": {
+          "question": "问：我无法登录我的账户",
+          "answer": "答：尝试清除浏览器缓存和Cookie，或使用无痕/隐私窗口。如果问题仍然存在，请联系我们并提供您的浏览器信息和错误消息详情。"
+        }
+      },
+      "credits": {
+        "title": "积分和计费",
+        "q1": {
+          "question": "问：积分是如何工作的？",
+          "answer": "答：积分根据所需的AI处理消耗。文本到图像生成消耗10积分，自定义宽高比等附加功能会消耗额外积分。"
+        },
+        "q2": {
+          "question": "问：我可以申请未使用积分的退款吗？",
+          "answer": "答：请通过 drewgrant616@gmail.com 联系我们，我们将根据具体情况讨论退款请求。"
+        }
+      },
+      "processing": {
+        "title": "图像处理",
+        "q1": {
+          "question": "问：为什么我的图像处理时间这么长？",
+          "answer": "答：AI图像生成通常需要30-60秒。服务器高负载时偶尔可能会导致更长的处理时间。"
+        },
+        "q2": {
+          "question": "问：支持哪些图像格式？",
+          "answer": "答：我们支持常见格式，包括JPG、PNG和WebP上传。生成的图像以PNG格式提供。"
+        }
+      }
+    },
+    "responseTimes": {
+      "title": "响应时间",
+      "general": {
+        "label": "一般询问",
+        "time": "24小时内"
+      },
+      "technical": {
+        "label": "技术支持",
+        "time": "工作日12小时内"
+      },
+      "urgent": {
+        "label": "紧急问题",
+        "time": "我们会尽快回复"
+      }
+    },
+    "businessHours": {
+      "title": "工作时间",
+      "description": "我们的团队可以回复邮件的时间：",
+      "weekdays": {
+        "label": "周一至周五",
+        "time": "上午9:00 - 下午6:00 (UTC)"
+      },
+      "weekends": {
+        "label": "周末",
+        "time": "紧急事务的有限可用性"
+      }
+    },
+    "socialMedia": {
+      "title": "社交媒体",
+      "description": "关注我们获取最新功能和公告：",
+      "follow": "关注我们获取产品更新和提示",
+      "share": "使用 #NanoEdit 分享您的作品"
+    },
+    "feedbackForm": {
+      "title": "反馈表单",
+      "comingSoon": "即将推出",
+      "description": "我们正在开发一个集成的反馈表单，让您更容易分享想法和建议。"
+    },
+    "office": {
+      "title": "办公信息",
+      "description": "NanoEdit 采用远程优先的运营模式，让我们能够专注于为全球用户构建最佳的AI图像编辑体验。"
+    },
+    "footer": {
+      "thanks": "感谢您选择 NanoEdit！",
+      "message": "您的反馈和问题帮助我们改进平台，更好地服务创意社区。"
+    }
+  },
+  "hero": {
+    "happyUsers": {
+      "caption": "来自 {count}+ 位满意用户"
+    }
+  }
+}
